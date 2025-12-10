@@ -1,0 +1,8 @@
+streamlit>=1.30
+tensorflow==2.18.0
+keras>=3.3.0
+numpy
+pandas
+scikit-learn
+joblib
+pillow
